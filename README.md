@@ -147,7 +147,7 @@ The code:
 
 The circuit diagram below represents the NodeMCU, soil-moisture sensor, relay, pump, and external pump supply arrangement.
 
-![Smart irrigation circuit diagram](Circuit_Diagram/CIRCUIT.jpeg)
+![Smart irrigation circuit diagram](CIRCUIT_DIAGRAM/CIRCUIT.jpeg)
 
 ---
 
