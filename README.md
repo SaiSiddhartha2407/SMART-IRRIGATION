@@ -131,7 +131,7 @@ The ESP8266 connects to the Blynk cloud using the Wi-Fi credentials and device a
 
 The Arduino sketch is located at:
 
-[`Source_Code/Plant_Watering_System.ino`](Source_Code/Plant_Watering_System.ino)
+[`SRC/smart_irrigation.ino`](Refer from there)
 
 The code:
 - Initializes the LCD and relay output.
@@ -147,7 +147,7 @@ The code:
 
 The circuit diagram below represents the NodeMCU, soil-moisture sensor, relay, pump, and external pump supply arrangement.
 
-![Smart irrigation circuit diagram](Circuit_Diagram/circuit_diagram.png)
+![Smart irrigation circuit diagram](Circuit_Diagram/CIRCUIT.jpeg)
 
 ---
 
@@ -157,7 +157,7 @@ The circuit diagram below represents the NodeMCU, soil-moisture sensor, relay, p
 
 The supplied dashboard screenshot shows the Smart Irrigation interface and its displayed gauges and controls.
 
-![Blynk dashboard screenshot](Images/01_Blynk_Dashboard/dashboard_overview.jpg)
+![Blynk dashboard screenshot](IMAGES/BLYNK_DASHBOARD/BLYNK_DASHBOARD_OVERVIEW.jpeg)
 
 ### Blynk event notifications
 
@@ -165,15 +165,17 @@ The following screenshots were supplied as project notification evidence.
 
 **Motion detected notification**
 
-![Motion detected notification](Images/02_Notifications/motion_detected.jpg)
+![Motion detected notification](IMAGES/NOTIFICATIONS/MOTION_DETECTED.jpeg)
 
 **Rain detected notification**
 
-![Rain detected notification](Images/02_Notifications/rain_detected.jpg)
+![Rain detected notification](IMAGES/NOTIFICATIONS/RAIN_DETECTED.jpeg)
+
 
 **Pump started notification**
 
-![Pump started notification](Images/02_Notifications/pump_started.jpg)
+![Pump started notification](IMAGES/NOTIFICATIONS/PUMP_STARTED.jpeg)
+
 
 > **Feature-scope clarification:** The dashboard and notification screenshots include labels for temperature, humidity, rain, PIR motion, and event notifications. Those features are not implemented by the Arduino sketch included in this repository, which only reads the soil-moisture sensor and controls the pump through Blynk `V0` and `V1`. Do not treat the extra dashboard indicators or notifications as features of this source-code version unless the corresponding sensors, event configuration, and firmware are added and documented separately.
 
@@ -183,7 +185,7 @@ The following screenshots were supplied as project notification evidence.
 
 The project demonstration video is stored at:
 
-[`Demo_Video/project_demo.mp4`](Demo_Video/project_demo.mp4)
+[`Demo_Video/project_demo.mp4`](DEMO_VIDEO/DEMO.mp4)
 
 Open or download the video from the repository to view the prototype demonstration.
 
